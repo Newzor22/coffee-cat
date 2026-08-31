@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Coffee Cat</title>
+    <meta name="description" content="Menu digital responsive para Coffee Cat, proyecto web construido con HTML5 y CSS3.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+body {
+           
+ background-image: url('images/fondo.jpg');            
+background-size: cover;
+            
+background-position: center;
+            
+background-attachment: fixed;
+            
+background-color: #F5F2EC; 
+      }
+        .menu-hero {
+            height: 30vh;
+            background: linear-gradient(rgba(60,47,47,0.8), rgba(60,47,47,0.8)), 
+                        center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .menu-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 35px;
+        }
+        .menu-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+position:relative;
+        }
+.menu-card::before {
+            
+content: "";
+            
+position: absolute;
+            
+top: 0; 
+left: 0;
+            
+width: 100%;
+            
+height: 100%;
+            
+background-size: cover;
+            
+background-position: center;
+            
+opacity: 0.12;                      
+z-index: 0;
+            
+pointer-events: none;
+        
+}
+
+        
+.bebidas-frias::before    { background-image: url('images/fondo.jpg'); }
+        
+.bebidas-calientes::before{ background-image: url('images/fondo.jpg'); }
+        
+.dulces::before           { background-image: url('images/fondo.jpg'); }
+        
+.salados::before          { background-image: url('images/fondo.jpg'); }
+        .menu-card:hover {
+            transform: translateY(-10px);
+        }
+        .menu-card h3 {
+            background: #3E2723;
+            color: #FFFFFF;
+            padding: 18px;
+            text-align: center;
+            font-size: 1.65rem;
+            margin: 0;
+        }
+        .category-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+.subcategory {
+            
+margin: 20px 0 10px 0;
+            
+font-weight: 700;
+            
+color: #2C1F1F;                     
+font-size: 1.2rem;
+            
+border-bottom: 2px solid #E8B923;
+            
+padding-bottom: 6px;
+            
+letter-spacing: 0.5px;
+        
+}
+        .menu-list {
+            padding: 20px;
+            list-style: none;
+        }
+        .menu-list li {
+            padding: 9px 0;
+            border-bottom: 1px dashed #ddd;
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.1rem;
+        }
+        .menu-list .subcategory {
+            display: block;
+            margin: 20px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #E8B923;
+        }
+        .menu-list li:last-child {
+            border-bottom: none;
+        }
+        @media (max-width: 520px) {
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-list li {
+                gap: 16px;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+        
+<nav class="navbar">
+            
+<div class="logo">
+                
+<img src="images/Logo.jpg" alt="Logo Coffee Cat" class="logo-img">
+                
+<h1>Coffee Cat</h1>
+            
+</div>
+            
+<ul class="links">
+                
+<li><a href="index.html" class="btn-nav">Inicio</a>
+
+<li><a href="historia.html" class="btn-nav">Nosotros</a></li>
+                
+<li><a href="mision-vision.html" class="btn-nav">Misión y Visión <span class="arrow">▼</span></a>
+                    <ul class="submenu">
+                        
+<li><a href="mision-vision.html#valores">Nuestros Valores</a></li>
+                        
+<li><a href="mision-vision.html#objetivos">Nuestros Objetivos</a></li>
+                    
+</ul>
+
+<li><a href="menu.html" class="btn-nav">Menú</a></li>
+                
+<li><a href="sala_gatos.html" class="btn-nav">Sala de Gatos <span class="arrow">▼</span></a>
+                    
+<ul class="submenu">
+                        
+<li><a href="sala_gatos.html">Gatos Residentes</a></li>
+                        
+<li><a href="horario-gatos.html">Horario de Gatos</a></li>
+                        
+<li><a href="reglas-sala.html">Reglas de la Sala</a></li>
+                    
+</ul>
+
+<li><a href="contactos.html" class="btn-nav">Contacto</a></li>
+            
+</ul>
+        
+</nav>
+    
+</header>
+    
+    
+    <section class="menu-hero">
+        <div>
+            <h1 style="font-size: 3rem; margin-bottom: 8px;">Nuestro Menú</h1>
+            <p style="font-size: 1.3rem;">Disfrutá de lo mejor del café junto a nuestros michis</p>
+        </div>
+    </section>
+
+    <div class="menu-container">
+        <div class="menu-grid">
+
+            
+            <div class="menu-card">
+                
+<h3>Bebidas Frías</h3>
+                
+
+         
+                
+<ul class="menu-list">
+                    
+<li class="subcategory">ICED</li>
+                    
+<li>Iced Mocha <span>25.000 Gs</span></li>
+                    
+<li>Caramel Ice <span>25.000 Gs</span></li>
+                    
+<li>Vanilla Ice <span>25.000 Gs</span></li>
+                    
+<li>Iced Latte <span>24.000 Gs</span></li>
+
+  
+<li>Iced Americano <span>24.000 Gs</span></li>  
+<li>Iced Cappuccino <span>24.000 Gs</span></li>  
+<li>Iced Choco <span>20.000 Gs</span></li>              
+<li class="subcategory">JUGOS</li>
+                    
+<li>Jugo de Naranja / Limón  / Naranja / Durazno <span>15.000 Gs</span></li>
+
+                    
+<li class="subcategory">GASEOSAS</li>
+                    
+<li>Fanta Guaraná / Naranja  <span>10.000 Gs</span></li>
+
+ 
+<li>Coca Cola / Coca Cola Cero (500 ml) <span>10.000 Gs</span></li>
+
+          
+<li>Sprite <span>10.000 Gs</span></li>
+
+
+<li>Coca Cola en lata / Coca Cola en lata sin azúcar <span>8.000 Gs</span></li>
+<li class="subcategory">Frappes</li>
+<li> Tradicional <span>25.000 Gs</span></li>
+<li> Canela <span>25.000 Gs</span></li>
+<li> Caramelo <span>28.000 Gs</span></li>
+<li> Chocolate <span>28.000 Gs</span></li>
+<li> Oreo <span>30.000 Gs</span></li>
+<li> Vainilla <span>28.000 Gs</span></li>
+<li> Dulce de Leche <span>28.000 Gs</span></li>
+<li> Brownie <span>30.000 Gs</span></li>
+<li class="subcategory">Milkshakes</li>
+<li> Americana <span>28.000 Gs</span></li>
+<li> Chocolate <span>28.000 Gs</span></li>
+<li> Vainilla <span>28.000 Gs</span></li>
+<li> Caramelo <span>28.000 Gs</span></li>
+<li> Canela <span>28.000 Gs</span></li>
+<li> Brownie <span>30.000 Gs</span></li>
+<li> Oreo <span>30.000 Gs</span></li>
+<li class="subcategory">OTROS</li>
+                    
+<li>Agua con / sin gas <span>8.000 Gs</span></li>
+         
+</ul>
+            
+</div>
+
+            
+            <div class="menu-card">
+                
+<h3>Bebidas Calientes</h3>
+                
+
+                
+                
+<ul class="menu-list">
+                    
+<li class="subcategory">ESPECIALIDADES</li>
+                    
+<li>Coffee Cat <span>24.000 Gs</span></li>
+                    
+<li>Cortado <span>22.000 Gs</span></li>
+                    
+<li>Cortadito <span>18.000 Gs</span></li>
+
+ 
+<li>Catpuccino <span>22.000 Gs</span></li>
+                    
+<li>Affogato <span>25.000 Gs</span></li>
+<li>Moccha <span>24.000 Gs</span></li>
+                    
+<li>Sub-Cat <span>25.000 Gs</span></li>
+<li>Micchiato <span>18.000 Gs</span></li>
+                    
+<li>Americano <span>20.000 Gs</span></li> 
+<li>Chocolatada Caliente <span>18.000 Gs</span></li>
+                                      
+<li class="subcategory">ESPRESSO</li>
+                    
+<li>Simple <span>14.000 Gs</span></li>
+                    
+<li>Doble <span>16.000 Gs</span></li>
+
+    
+<li>Gato Negro <span>15.000 Gs</span></li>
+<li class="subcategory">LATTE</li>
+                    
+<li>Latte <span>20.000 Gs</span></li>
+                    
+<li>Vainilla <span>24.000 Gs</span></li>
+
+    
+<li>Caramelo <span>24.000 Gs</span></li>                
+<li class="subcategory">TÉ</li>
+                    
+<li>Caliente (Manzanilla-Anís-Verde-Negro-Boldo-Canela) <span>15.000 Gs</span></li>
+                    
+<li>Frío <span>18.000 Gs</span></li>
+                    
+<li>Agregado de leche <span>5.000 Gs</span></li>
+
+</ul>
+            
+</div>
+
+   
+            <div class="menu-card">
+                
+<h3>Dulces</h3>
+                
+
+            
+                
+<ul class="menu-list">
+                    
+<li class="subcategory">TORTAS Y DULCES</li>
+                    
+<li>Alfajor de Maicena <span>10.000 Gs</span></li>
+  
+<li>Alfajorcito de Maicena <span>4.000 Gs</span></li>
+                  
+<li>Brownie <span>18.000 Gs</span></li>
+  
+<li>Brownie con helado <span>24.000 Gs</span></li>                  
+<li>Red Velvet <span>25.000 Gs</span></li>
+                    
+<li>Cheesecake de frutilla<span>25.000 Gs</span></li>
+
+ 
+<li>Torta Marmolada <span>12.000 Gs</span></li>
+<li>Pie de Limón <span>25.000 Gs</span></li>
+<li>Donas <span>20.000 Gs</span></li>   
+<li>Donitas <span>10.000 Gs</span></li>
+<li>Pastafrola <span>15.000 Gs</span></li>
+<li>Cookies de gatitos <span>20.000 Gs</span></li>    
+<li>Paleta de Gatitos <span>20.000 Gs</span></li>            
+<li class="subcategory">MEDIALUNAS</li>
+                    
+<li>Clásica <span>10.000 Gs</span></li>
+ 
+<li>Dulce de leche <span>12.000 Gs</span></li>  
+<li>Crema /  Guayaba <span>12.000 Gs</span></li>                 
+<li>Croissants <span>22.000 Gs</span></li>
+ 
+<li>Croissants sin relleno <span>20.000 Gs</span></li>
+                    
+<li class="subcategory">KETO</li>  
+<li>Pastafree <span>15.000 Gs</span></li>  
+<li>Cookies <span>22.000 Gs</span></li>          
+</ul>
+            
+</div>
+
+            
+            <div class="menu-card">
+                
+<h3>Salados</h3>
+                               
+                
+<ul class="menu-list">
+                    
+<li class="subcategory">SANDWICHES</li>
+                    
+<li>Cat Sandwich (Pollo desmechado, mayonesa, queso cheddar, tomate, lechuga)<span>35.000 Gs</span></li>
+                    
+<li>Miau Sandwich (Pan lactal, lechuga, albahaca, mayonesa, jamón) <span>30.000 Gs</span></li>
+
+             
+<li class="subcategory">MIXTOS</li>
+                    
+<li>Mixto Jamón y Queso <span>20.000 Gs</span></li>
+ 
+<li>Mixto de Pan Árabe <span>22.000 Gs</span></li> 
+<li class="subcategory">TARTAS</li>
+
+<li>Jamón y Queso <span>25.000 Gs</span></li>
+<li>Espinaca <span>25.000 Gs</span></li>
+<li class="subcategory">PIZZAS</li>
+<li>Pizzeta Mozzarella <span>25.000 Gs</span></li>
+
+ 
+<li>Pepperoni <span>30.000 Gs</span></li>
+<li>Napolitana <span>30.000 Gs</span></li>  
+<li>Panceta <span>30.000 Gs</span></li>  
+<li>Catupyry <span>30.000 Gs</span></li>               
+<li class="subcategory">OTROS</li>
+                    
+<li>Huevo Revuelto <span>15.000 - 20.000 Gs</span></li>
+                    
+<li>Cat Mbejú <span>15.000 Gs</span></li>
+
+<li>Chipatita Pirú <span>10.000 Gs</span></li> 
+<li>Tostadas con mermelada o manteca <span>10.000 Gs</span></li>               
+</ul>
+            
+</div>
+    </div>
+<!--Footer-->
+   <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Logo + descripción -->
+            <div class="footer-section">
+                <h2 class="logo">Coffee Cat</h2>
+                <p>El mejor café para amantes de los gatos 🐾☕</p>
+
+                <div class="socials">
+                    <a href="https://www.facebook.com/p/Coffee-Cat-100092544182361">Facebook</a>
+                    <a href="https://www.instagram.com/coffeecatpy/">Instagram</a>
+                    <a href="https://l.instagram.com/?u=https%3A%2F%2Fwa.link%2Fw6qztu&e=AUAOPYR4AI6W5mHguHV0XzVhAuU5HAE86-wIhbvO4Sow03y279fiXskmsUlhV_dqz36SaTsxiAUrmPyXshAjTEuTcC44mNDtVpOTJNrrdW5I13S5M8r8-esqf-oHvlSwPQ90FkMQ5e4abL2LXFz96Q">WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- Ubicación -->
+            <div class="footer-section">
+                <h3>Ubicación</h3>
+                <p>Teniente segundo benigno entre Luis morales y Diego De Silva y Velazquez , Asunción, Paraguay</p>
+            </div>
+
+            <!-- Contacto -->
+            <div class="footer-section">
+                <h3>Contáctanos</h3>
+                <p>+595 971 998099</p>
+            </div>
+
+        </div>
+
+        <!-- Parte inferior -->
+        <div class="footer-bottom">
+            <p>© 2026 Coffee Cat. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+
